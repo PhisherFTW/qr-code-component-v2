@@ -1,0 +1,43 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 8em;
+    background-color: var(--background)
+}
+
+
+:root {
+    --White: hsl(0, 0%, 100%);
+    --Slate-300: hsl(212, 45%, 89%);
+    --Slate-500: hsl(216, 15%, 48%);
+    --Slate-900: hsl(218, 44%, 22%);
+    --background: rgba(213,225,239,255);
+}
+@font-face {
+    font-family: Outfit;
+    src: url(https://fonts.google.com/specimen/Outfit);
+}
+
+.headr{
+    color: var(--Slate-900);
+    font-weight: 700;
+    font-size: 1.20em;
+}
+.desc {
+    font-weight: 400;
+    font-size: 15px;
+    color: var(--Slate-500);
+}
+.card {
+    background-color: var(--White);
+    text-align: center;
+    width: 15em;
+    border-radius: 0.6em;
+    padding: 1em;
+}
+.qr {
+    width: 15em;
+    border-radius: 0.3em;
+}
